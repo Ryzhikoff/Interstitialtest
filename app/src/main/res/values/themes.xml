@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.Interstitialtest" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>
